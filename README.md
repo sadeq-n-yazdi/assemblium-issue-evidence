@@ -27,3 +27,5 @@ The test pages hold no personal data.
 - issue-grid-tracks, pr-grid-tracks: grid track sizes (fr and fixed tracks)
 
 - pr-svg-css-paint: SVG fill/stroke from style rules (issue 5)
+
+- issue-animation: CSS, SMIL and Web Animations on SVG and HTML
