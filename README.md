@@ -17,3 +17,5 @@ The test pages hold no personal data.
 - rtl-direction: before and after screenshots for the dir / direction / text-align change
 
 - issue-rtl-columns: grid and flex row order in an RTL page
+
+- pr-rtl-columns: before and after screenshots for the RTL grid and flex row order fix
