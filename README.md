@@ -45,3 +45,11 @@ The test pages hold no personal data.
 - issue-bidi-plaintext-lang: unicode-bidi:plaintext, dir=auto and :lang() (before, after, Chrome); own test pages with a block link inside a heading
 - issue-unicode-range: @font-face unicode-range ignored, faces after the eighth dropped (before, after, Chrome); own test page using DejaVu fonts
 - issue-system-fonts: installed fonts by family name, family lists, generic families (before, after, Chrome); own test page
+- issue-layout-flex-column/: own reduced page; compare.png shows before, after and Chrome.
+- issue-layout-100vh/: own reduced page; compare.png shows before, after and Chrome.
+- issue-layout-img-box/: own reduced page; compare.png shows before, after and Chrome.
+- issue-layout-jpeg-progressive/: own reduced page; compare.png shows before, after and Chrome.
+- issue-layout-grid-min/: own reduced page; compare.png shows before, after and Chrome.
+- issue-layout-aspect-ratio/: own reduced page; compare.png shows before, after and Chrome.
+- issue-layout-abs-bottom/: own reduced page; compare.png shows before, after and Chrome.
+- issue-layout-grid-stretch/: own reduced page; compare.png shows before, after and Chrome.
