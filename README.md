@@ -9,6 +9,7 @@ Each folder holds the images of one report and the HTML files that make them.
 |---|---|
 | issue-5-svg-css | Inline SVG: CSS fill and stroke rules are ignored |
 | issue-2-persian | Persian text: letter joining, ZWNJ, digits, direction |
+| pr-persian-shaping | Before and after screenshots for the Persian shaping fix |
 
 Each image compares Assemblium 0.10.1 with Google Chrome 159 on Ubuntu 26.04.
 The test pages hold no personal data.
