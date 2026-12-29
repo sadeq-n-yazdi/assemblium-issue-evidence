@@ -25,3 +25,5 @@ The test pages hold no personal data.
 - pr-rtl-blocks: before and after screenshots for the RTL fixed-width block fix
 
 - issue-grid-tracks, pr-grid-tracks: grid track sizes (fr and fixed tracks)
+
+- pr-svg-css-paint: SVG fill/stroke from style rules (issue 5)
