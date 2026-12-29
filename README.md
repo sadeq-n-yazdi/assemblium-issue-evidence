@@ -19,3 +19,5 @@ The test pages hold no personal data.
 - issue-rtl-columns: grid and flex row order in an RTL page
 
 - pr-rtl-columns: before and after screenshots for the RTL grid and flex row order fix
+
+- issue-rtl-blocks: fixed-width block position in an RTL page
