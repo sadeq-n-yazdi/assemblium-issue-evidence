@@ -35,3 +35,5 @@ The test pages hold no personal data.
 - pr-font-face: after the per-family @font-face change
 
 - issue-emoji: emoji and colour fonts are not drawn
+
+- pr-emoji: after the colour emoji change
