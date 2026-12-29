@@ -31,3 +31,5 @@ The test pages hold no personal data.
 - issue-animation: CSS, SMIL and Web Animations on SVG and HTML
 
 - issue-fontface: @font-face applies one font to all text
+
+- pr-font-face: after the per-family @font-face change
