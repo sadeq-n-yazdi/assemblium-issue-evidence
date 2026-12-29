@@ -13,3 +13,5 @@ Each folder holds the images of one report and the HTML files that make them.
 
 Each image compares Assemblium 0.10.1 with Google Chrome 159 on Ubuntu 26.04.
 The test pages hold no personal data.
+
+- rtl-direction: before and after screenshots for the dir / direction / text-align change
