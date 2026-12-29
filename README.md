@@ -29,3 +29,5 @@ The test pages hold no personal data.
 - pr-svg-css-paint: SVG fill/stroke from style rules (issue 5)
 
 - issue-animation: CSS, SMIL and Web Animations on SVG and HTML
+
+- issue-fontface: @font-face applies one font to all text
