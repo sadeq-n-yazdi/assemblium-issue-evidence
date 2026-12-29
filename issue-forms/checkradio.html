@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:10px;font:15px DejaVu Sans,sans-serif;background:#fff;color:#111}div{margin:7px 0}b{display:inline-block;width:150px;font:12px DejaVu Sans;color:#555}input,textarea,select{font:15px DejaVu Sans,sans-serif}</style></head><body><div><b>checkbox</b><input type="checkbox"> <input type="checkbox" checked> <input type="checkbox" disabled> <input type="checkbox" checked disabled> (off, on, disabled, on+disabled)</div>
+<div><b>radio group</b><input type="radio" name="r" checked> A <input type="radio" name="r"> B <input type="radio" name="r" disabled> C (A checked, C disabled)</div>
+<div><b>set by script</b><input id="c" type="checkbox"> <input id="r" type="radio"> <span id="o"></span></div>
+<div><b>indeterminate</b><input id="i" type="checkbox"></div>
+<script>c.checked=true;r.checked=true;i.indeterminate=true;o.textContent=" c.checked="+c.checked+" r.checked="+r.checked</script></body></html>
