@@ -40,3 +40,4 @@ The test pages hold no personal data.
 - issue-forms: form controls (password, checkbox, select, textarea, sizing, new types) and RTL/mixed text in inputs, compared with Chrome 159
 - issue-font-shorthand: @font-face family set by the font shorthand (before, after, Chrome 159)
 - issue-arabic-gsub: Persian text in a web font that joins letters with GSUB (Lalezar) falls back to the default font
+- issue-ext-font-face: @font-face in a linked stylesheet is not loaded; relative font URLs are resolved against the page (own test pages)
