@@ -1,0 +1,21 @@
+<!doctype html><meta charset=utf-8>
+<style>
+body{margin:10px;font-size:24px}
+p{margin:4px 0;border:1px solid #999}
+[dir=rtl]{background:#fcc}
+:lang(fa){color:#00c}
+[dir=rtl] b{color:#c00}
+:lang(fa) i{color:#0a0}
+.pt{unicode-bidi:plaintext;text-align:start}
+</style><body>
+<p dir="rtl">attr rtl bg + <b>bold red</b></p>
+<p lang="fa">lang fa blue <i>italic green</i></p>
+<div lang="fa"><p>inherit lang blue</p></div>
+<p lang="fa-IR">lang fa-IR blue</p>
+<p lang="en">lang en black</p>
+<p dir="auto">hello dir auto ltr</p>
+<p dir="auto">سلام dir auto rtl</p>
+<p dir="auto">  123 سلام dir auto digits first</p>
+<p class="pt">plaintext ltr</p>
+<p class="pt">سلام plaintext rtl</p>
+<p dir="rtl" style="text-align:end">end in rtl</p>

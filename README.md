@@ -41,3 +41,5 @@ The test pages hold no personal data.
 - issue-font-shorthand: @font-face family set by the font shorthand (before, after, Chrome 159)
 - issue-arabic-gsub: Persian text in a web font that joins letters with GSUB (Lalezar) falls back to the default font
 - issue-ext-font-face: @font-face in a linked stylesheet is not loaded; relative font URLs are resolved against the page (own test pages)
+- issue-implied-body: pages without html/head/body tags: the body CSS rule is not applied (before, after, Chrome); own test pages
+- issue-bidi-plaintext-lang: unicode-bidi:plaintext, dir=auto and :lang() (before, after, Chrome); own test pages with a block link inside a heading
