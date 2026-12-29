@@ -38,3 +38,4 @@ The test pages hold no personal data.
 
 - pr-emoji: after the colour emoji change
 - issue-forms: form controls (password, checkbox, select, textarea, sizing, new types) and RTL/mixed text in inputs, compared with Chrome 159
+- issue-font-shorthand: @font-face family set by the font shorthand (before, after, Chrome 159)
