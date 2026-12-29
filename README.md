@@ -15,3 +15,5 @@ Each image compares Assemblium 0.10.1 with Google Chrome 159 on Ubuntu 26.04.
 The test pages hold no personal data.
 
 - rtl-direction: before and after screenshots for the dir / direction / text-align change
+
+- issue-rtl-columns: grid and flex row order in an RTL page

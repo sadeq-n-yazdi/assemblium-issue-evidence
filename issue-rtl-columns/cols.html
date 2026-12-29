@@ -1,0 +1,12 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8"><style>
+body{font:20px DejaVu Sans,sans-serif;margin:12px;width:640px}
+.g{display:grid;grid-template-columns:1fr 200px;gap:16px;margin:8px 0}
+.f{display:flex;gap:16px;margin:8px 0}
+.g div,.f div{padding:8px;color:#fff}
+.a{background:#c0392b}.b{background:#2471a3}.c{background:#1e8449}
+</style></head><body>
+<p>grid: 1fr 200px (A should be on the right)</p>
+<div class="g"><div class="a">A first</div><div class="b">B second</div></div>
+<p>flex row (A should be on the right)</p>
+<div class="f"><div class="a">A first</div><div class="b">B second</div><div class="c">C third</div></div>
+</body></html>
