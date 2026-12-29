@@ -43,3 +43,5 @@ The test pages hold no personal data.
 - issue-ext-font-face: @font-face in a linked stylesheet is not loaded; relative font URLs are resolved against the page (own test pages)
 - issue-implied-body: pages without html/head/body tags: the body CSS rule is not applied (before, after, Chrome); own test pages
 - issue-bidi-plaintext-lang: unicode-bidi:plaintext, dir=auto and :lang() (before, after, Chrome); own test pages with a block link inside a heading
+- issue-unicode-range: @font-face unicode-range ignored, faces after the eighth dropped (before, after, Chrome); own test page using DejaVu fonts
+- issue-system-fonts: installed fonts by family name, family lists, generic families (before, after, Chrome); own test page
